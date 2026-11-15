@@ -5,11 +5,12 @@ Base de datos de **700 negocios de Medellín** sacada de Google Maps (vía Apify
 | Archivo | Para qué |
 |---|---|
 | `prospectos-medellin-2026-11.xlsx` | Base principal. Hojas: **Contactar ya (A)**, Base completa, Resumen por nicho, Guiones WhatsApp, Metodología |
+| `panel-prospectos.html` | Panel visual: resumen, nichos, mapa y lista con botón de WhatsApp |
 | `prospectos-medellin-2026-11.csv` | La misma base completa, para importar en un CRM o herramienta de WhatsApp |
 
 ## Números clave
 - 700 negocios · **504 con celular (WhatsApp probable)** con link `wa.me` directo
-- **408 sin página web propia** (292 sin web + 108 que solo enlazan a Instagram/Facebook/link en bio)
+- **400 sin página web propia** (292 sin web + 108 que solo enlazan a Instagram, Facebook, WhatsApp o link en bio)
 - **153 con la ficha de Google sin reclamar** → venta directa del servicio de Ficha de Google ($250.000)
 - **103 prospectos prioridad A** (puntaje alto + WhatsApp)
 - 20 cadenas/negocios grandes descartados
