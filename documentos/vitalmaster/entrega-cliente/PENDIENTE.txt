@@ -1,4 +1,11 @@
-VITALMASTER · GUÍAS PARA EL CLIENTE · ESTADO (7 dic 2026)
+VITALMASTER · ENTREGA AL CLIENTE · ESTADO (7 dic 2026)
+
+CAMBIO: las "guías" se reemplazaron por 4 informes en formato celular (540x960, letra grande, una idea por página):
+  VitalMaster-1-Posicionamiento-y-Google.pdf, -2-Campanas-Facebook-e-Instagram.pdf, -3-Campanas-Google.pdf, -4-CRM-VitalMaster.pdf
+  Fuente: fuente/generar.py (HTML) + fuente/pdf.js (Playwright -> PDF). Uso: cd fuente && python3 generar.py <salida> && node pdf.js $PWD/lista.json
+  Tono pedido por el cliente: todo listo e implementado; Meta solo inversión por día (A Vender 7.000, B Catálogo 4.000, C Recordar 3.700, D Sedes 3.700 = 18.400); Google A Catálogo 9.000, B Sedes 3.000.
+
+--- Lo de abajo es el historial anterior (guías ya retiradas) ---
 
 HECHO
 - Guia-1..4 PDF regenerados con generar-guias.py (fuentes: Arial en Windows, Liberation en Linux).
