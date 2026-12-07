@@ -1,0 +1,25 @@
+GUÍAS PARA EL CLIENTE · ESTADO (2026-12-06)
+
+HECHO (en esta carpeta)
+- Guia-1-Google-medicion-y-presencia.pdf  (GTM, GA4, Search Console, Maps, Google Ads)
+- Guia-2-Anuncios-Meta.pdf                 (4 campañas, presupuesto $18.400/día = $552.000/mes, qué esperar, pendientes)
+- Guia-3-Anuncios-Google-Ads.pdf           (2 campañas desde 4-Google-Ads-campanas/*.csv, grupos, búsquedas, presupuesto; total Meta+Google+YouTube $33.400/día)
+- Guia-4-CRM.pdf                           (cómo se usa; tabla de asesoras EN BLANCO)
+- generar-guias.py: regenera los 4 PDF:  python -I -X utf8 generar-guias.py "<ruta de VitalMaster-Sesion-Escritorio>"
+
+FALTA (pedido del usuario)
+1. Agregar PANTALLAZOS reales a cada guía (pedido explícito).
+   - Guía 1: Analytics (informe en tiempo real / eventos whatsapp_click), Tag Manager, Maps.
+   - Guía 3: las campañas son CSV, no hay pantallas en Google Ads (falta tarjeta). Se puede mostrar el anuncio de ejemplo.
+   - Tomar capturas con Chrome (extensión, Browser 2) con save_to_disk y meterlas con Image() en generar-guias.py.
+2. VIDEOS (el usuario los prefiere para):
+   - CRM: recorrido por Página web, En vivo, Pegar chat, Ventas hasta Entregado, Configuración.
+   - Anuncios de Meta: recorrido por las 4 campañas en borrador (sin tocar Publicar ni "Obtener vista previa para publicar").
+   Opción: gif_creator de la extensión de Chrome, o capturas + ffmpeg.
+3. Guía 4 CRM: el estado del CRM lo está trabajando otra sesión (instrucciones del usuario: horario L-V 8-16, sáb 8-12; asistente cargado y APAGADO; asesoras por sede). Confirmar con esa sesión qué quedó, y llenar la tabla de asesoras (nombre, sede, función) SIN contraseñas en el PDF.
+4. Subir todo al repositorio agenciavectorial/agencia-vectorial-medios (el usuario lo pidió). La rama que nombró (ccr-c563cdec-pov9az) no existe en GitHub; ramas existentes: main, ccr-40ecde69-sq515s, claude/*. Preguntar en cuál.
+
+DATOS CLAVE
+- Search Console: propiedad creada, SIN verificar (la guía dice "En proceso").
+- Meta: Recordar y Sedes a $3.700/día (mínimo de Meta $3.646), Vender $7.000, Catálogo $4.000.
+- Google: Catálogo $9.000/día, Sedes $3.000/día, YouTube $3.000/día (pendiente de videos).
