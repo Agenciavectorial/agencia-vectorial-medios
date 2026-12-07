@@ -13,8 +13,23 @@ OUT = os.path.join(BASE, '12-Guias-para-el-cliente')
 os.makedirs(OUT, exist_ok=True)
 LOGO = os.path.join(BASE, '6-Marca', 'logo.png')
 
-pdfmetrics.registerFont(TTFont('A', 'C:/Windows/Fonts/arial.ttf'))
-pdfmetrics.registerFont(TTFont('AB', 'C:/Windows/Fonts/arialbd.ttf'))
+_W = 'C:/Windows/Fonts/'
+_L = '/usr/share/fonts/truetype/liberation/'
+if os.path.exists(_W + 'arial.ttf'):
+    pdfmetrics.registerFont(TTFont('A', _W + 'arial.ttf')); pdfmetrics.registerFont(TTFont('AB', _W + 'arialbd.ttf'))
+else:
+    pdfmetrics.registerFont(TTFont('A', _L + 'LiberationSans-Regular.ttf')); pdfmetrics.registerFont(TTFont('AB', _L + 'LiberationSans-Bold.ttf'))
+IMG = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'img')
+def foto(nombre, ancho=17.0, pie_txt=''):
+    from reportlab.lib.utils import ImageReader
+    ruta = os.path.join(IMG, nombre)
+    if not os.path.exists(ruta): return []
+    w, hh = ImageReader(ruta).getSize()
+    alto = ancho * hh / w
+    if alto > 11.5: ancho, alto = ancho * 11.5 / alto, 11.5
+    el = [Image(ruta, width=ancho * cm, height=alto * cm)]
+    if pie_txt: el.append(Paragraph(pie_txt, st['small']))
+    return [KeepTogether(el), Spacer(1, 8)]
 from reportlab.pdfbase.pdfmetrics import registerFontFamily
 registerFontFamily('A', normal='A', bold='AB', italic='A', boldItalic='AB')
 
@@ -138,6 +153,7 @@ h += lista(['La agencia termina Search Console: verificación, mapa del sitio y 
             'Se registra el catálogo en Bing (el buscador de Microsoft), que copia lo de Google.',
             'Perfiles de Google Maps de las otras 3 sedes (Manizales, Pereira, Rionegro).'])
 h += [caja('<b>De ustedes no se necesita nada para esta parte</b>, salvo pedir reseñas. Todo lo que es medición queda funcionando solo.')]
+h += [caja('Las capturas de Analytics, Tag Manager y Google Maps se agregan en la reunión de entrega, con la sesión de VitalMaster abierta (son cuentas privadas del cliente).')]
 construir('Guia-1-Google-medicion-y-presencia.pdf', 'Guía 1 · Google', h)
 
 # ================= GUÍA 2: META =================
@@ -192,6 +208,9 @@ h += [P('Lo que falta y depende de ustedes', 'h2'),
              ['<b>Aprobar</b> los anuncios', 'Nada se enciende sin su visto bueno.', 'Revisar los anuncios con la agencia y dar el OK.'],
              ['<b>Videos</b> pendientes', 'Algunos anuncios están listos para video y hoy usan imagen.', 'Enviar los videos cuando estén grabados.']],
             [4.2, 6.2, 7.0])]
+h += [PageBreak(), P('Así se verán los anuncios', 'h2'), P('Una muestra por campaña. Vista de referencia; el aspecto final lo da Meta.', 'small')]
+for n, t in [('vender.png', 'Vender · Mensajes a WhatsApp'), ('catalogo.png', 'Catálogo'), ('recordar.png', 'Recordar (Remarketing)'), ('sedes.png', 'Sedes')]:
+    h += foto(n, 8.5, t)
 construir('Guia-2-Anuncios-Meta.pdf', 'Guía 2 · Meta', h)
 
 # ================= GUÍA 3: GOOGLE ADS =================
@@ -247,6 +266,8 @@ h += lista(['<b>1. Ustedes</b> agregan la tarjeta en Google Ads (hay un tutorial
             '<b>2. Ustedes</b> invitan a la agencia como administradora (nosotros les pasamos el correo).',
             '<b>3. La agencia</b> sube las 2 campañas con todas sus búsquedas y anuncios, en pausa.',
             '<b>4. Juntos</b> las revisamos y, con su OK, se encienden.'])
+h += [P('Así se verán en Google', 'h2'), P('Vista de referencia de dos anuncios de búsqueda.', 'small')]
+h += foto('ad0.png', 15) + foto('ad8.png', 15)
 construir('Guia-3-Anuncios-Google-Ads.pdf', 'Guía 3 · Google Ads', h)
 
 # ================= GUÍA 4: CRM =================
@@ -266,19 +287,23 @@ h += [P('En pocas palabras', 'h2'),
              ['<b>Configuración</b>', 'Horario de atención, reparto de chats por sede y el asistente de respuestas.']],
             [4.2, 13.2]),
       P('El día a día de una asesora', 'h2')]
+h += foto('crm-midia.png', 17, 'Mi día: quién espera respuesta, tareas y seguimientos de hoy.')
 h += lista(['<b>1.</b> Llega un chat. Si viene de un anuncio, ya trae el saludo de ese anuncio, así sabe de qué tratamiento hablar.',
             '<b>2.</b> Atiende al cliente por WhatsApp como siempre.',
             '<b>3.</b> Cuando hay pedido, copia la conversación y la pega en <b>Pegar chat</b>. El CRM crea el cliente y el pedido.',
             '<b>4.</b> En <b>Ventas</b> mueve el pedido a medida que avanza, hasta <b>Entregado</b>.',
             '<b>5.</b> Al entregar, envía el enlace de reseñas de Google (Guía 1).'])
+h += [PageBreak(), P('Las pantallas principales', 'h2')]
+for n, t in [('crm-web.png', 'Página web: personas que preguntaron, armaron pedido o dejaron su número.'), ('crm-vivo.png', 'En vivo: quién mira el catálogo ahora.'), ('crm-pegar.png', 'Pegar chat: se pega la conversación y el CRM saca los datos.'), ('crm-ventas.png', 'Ventas: tablero de pedidos hasta Entregado (ejemplo con datos de muestra).'), ('crm-reparto.png', 'Reparto: quién atiende cada etapa.')]:
+    h += foto(n, 16, t)
 h += [P('Configuración acordada', 'h2'),
       tabla([['Ajuste', 'Valor'],
-             ['Horario de atención', 'Lunes a viernes de 8:00 a.m. a 4:00 p.m. · Sábados de 8:00 a.m. a 12:00 m.'],
-             ['Reparto de chats', 'Por sede: cada asesora recibe los clientes de su ciudad.'],
+             ['Horario de atención', 'Lunes a sábado de 8:00 a.m. a 4:00 p.m. (hora de Colombia). El sábado hasta las 12:00 m. lo maneja cada asesora: el CRM permite un solo horario para todos los días.'],
+             ['Reparto de chats', 'Por etapa: Prospección recibe las consultas nuevas, Ventas asesora y cotiza, Cierre confirma, cobra y entrega. Regla: clientes de Medellín al equipo de Medellín.'],
              ['Asistente de respuestas', 'Con las indicaciones de la tienda cargadas. <b>Queda apagado</b> hasta que VitalMaster active su propia clave.']],
             [4.6, 12.8]),
       P('Equipo de asesoras', 'h2'),
-      tabla([['Nombre', 'Sede', 'Función'], ['', '', ''], ['', '', ''], ['', '', ''], ['', '', '']], [6.4, 5.0, 6.0]),
+      tabla([['Nombre', 'Sede', 'Función'], ['Asesor 1 (usuario asesor1)', 'Medellín', 'Prospección'], ['Asesor 2 (usuario asesor2)', 'Medellín', 'Ventas'], ['Asesor 3 (usuario asesor3)', 'Medellín', 'Cierre']], [6.4, 5.0, 6.0]),
       P('Los usuarios y contraseñas se entregan a cada asesora por separado.', 'small'),
       P('Buenas prácticas', 'h2')]
 h += lista(['Pegar <b>todos</b> los chats que terminan en venta: si no se pegan, no sabemos qué anuncio vendió.',
