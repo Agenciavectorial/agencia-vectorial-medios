@@ -1,6 +1,6 @@
 # Video CRM VitalMaster · Voz en off
 
-Video: `documentos/vitalmaster/entrega-cliente/Video CRM VitalMaster.mp4` (3 min 12 s, sin audio).
+Video: `documentos/vitalmaster/entrega-cliente/Video CRM VitalMaster.mp4` (3 min 12 s, ya con voz en off montada desde audios/).
 
 ## Qué se necesita
 - Generar **un archivo de audio por segmento** (MP3 o WAV), con la herramienta de voz que tiene licencia la agencia.
