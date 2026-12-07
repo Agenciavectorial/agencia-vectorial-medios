@@ -200,7 +200,7 @@ docs['4-CRM-VitalMaster'] = ('CRM', [
         'Conectado al catálogo: ve quién visita y qué pregunta.',
         'Importa la base de clientes desde Excel.',
         'Se ve bien en computador y en celular.']) +
-        '<div class="box gold">Hay un <b>video de 3 minutos</b> que muestra todo el recorrido: "Video-CRM-VitalMaster".</div>'),
+        '<div class="box gold">Hay un <b>video de 3 minutos</b> que muestra todo el recorrido: "Video CRM VitalMaster".</div>'),
     pagina('<h1>Mi día</h1><p>Lo primero que ve cada asesora: quién espera respuesta, las tareas y los seguimientos de hoy.</p>' + img('crm-midia.png')),
     pagina('<h1>Página web</h1><p>Las personas que preguntaron en el catálogo, armaron pedido, tocaron WhatsApp o <b>dejaron su número</b>. Primero los que dejaron número.</p>' + img('crm-web.png')),
     pagina('<h1>En vivo</h1><p>Quién está mirando el catálogo en este momento y qué le está preguntando al asesor del catálogo.</p>' + img('crm-vivo.png')),
@@ -222,10 +222,12 @@ docs['4-CRM-VitalMaster'] = ('CRM', [
         '<div class="box" style="margin-top:16px">Cada asesora con su propio usuario. Las contraseñas se entregan en persona.</div>'),
 ])
 
+NOMBRES = {'1-Posicionamiento-y-Google': '1 Posicionamiento y Google', '2-Campanas-Facebook-e-Instagram': '2 Campañas Facebook e Instagram', '3-Campanas-Google': '3 Campañas Google', '4-CRM-VitalMaster': '4 CRM'}
+
 if __name__ == '__main__':
     import json
     lista_html = []
     for nombre, (titulo, pags) in docs.items():
-        lista_html.append([doc(nombre, titulo, pags), os.path.join(OUT, 'VitalMaster-' + nombre + '.pdf')])
+        lista_html.append([doc(nombre, titulo, pags), os.path.join(OUT, 'VitalMaster ' + NOMBRES[nombre] + '.pdf')])
     json.dump(lista_html, open(os.path.join(AQUI, 'lista.json'), 'w'))
     print('\n'.join(x[1] for x in lista_html))
