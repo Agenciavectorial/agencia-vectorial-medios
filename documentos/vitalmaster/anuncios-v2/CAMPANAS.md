@@ -6,7 +6,7 @@ Presupuesto total: $12.000 a $15.000 al día (unos $4.000 a $5.000 por campaña)
 |---|---|---|---|
 | Articular · Mensajes WhatsApp | articular.mp4 + articular_feed.jpg + articular_historia.jpg | $5.000 | Colombia, 45 a 65+ años, intereses: salud natural, bienestar, nietos, jubilación |
 | Depurativo · Mensajes WhatsApp | depurativo.mp4 + feed + historia | $4.500 | Colombia, 40 a 65+, intereses: alimentación saludable, productos naturales |
-| Fibeston · Mensajes WhatsApp | fibeston.mp4 + feed + historia | $4.500 | Colombia, 40 a 65+, intereses: nutrición, vida saludable |
+| Digestivo · Mensajes WhatsApp | digestivo.mp4 + feed + historia | $4.500 | Colombia, 40 a 65+, intereses: nutrición, cocina saludable |
 
 - Objetivo: **Interacción → Mensajes (WhatsApp)**, al número 318 861 7668.
 - Ubicaciones: Advantage+, que incluye Reels, Historias y Feed. Cada formato ya tiene su pieza.
@@ -20,7 +20,7 @@ Presupuesto total: $12.000 a $15.000 al día (unos $4.000 a $5.000 por campaña)
 **Depurativo:**
 ¿Pesadez, llenura y el cuerpo cargado? 🌿 Tratamiento Depurativo VitalMaster: Jarabe Dremcol + Jarabe Hepa, con ruibarbo, cúrcuma y hierbas aromáticas. Apoyo natural para su colon e hígado. Solo $64.000. Pídalo por WhatsApp 👇
 
-**Fibeston:**
-¿Gases e inflamación todo el día? 🍋 Malteada Fibeston: fibra prebiótica con espinaca, té verde, alcachofa y limón. Apoyo natural para su digestión. Solo $65.000. Escríbanos 👇
+**Digestivo:**
+¿Acidez, ardor y llenura después de comer? 🍃 Tratamiento Digestivo VitalMaster: Malteada Citrux (pitaya, jengibre, avena y linaza) + Jarabe Ulsebiden. Apoyo natural para su estómago y colon. Solo $70.000. Escríbanos 👇
 
 Los clips de video son de Pexels, con licencia libre para uso comercial; los créditos están en `creditos.txt`.

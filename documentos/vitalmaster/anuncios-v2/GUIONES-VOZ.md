@@ -32,21 +32,21 @@ Los segundos marcan dónde empieza cada bloque dentro del video.
 | dep_07.mp3 | 23,3 s | 3,8 s | (Espacio del testimonio.) |
 | dep_08.mp3 | 27,3 s | 5,8 s | Tratamiento Depurativo, por solo sesenta y cuatro mil pesos. Pídalo ya por WhatsApp: tres, uno, ocho, ocho, seis, uno, siete, seis, seis, ocho. |
 
-## Video 3: Malteada Fibeston (33 s)
+## Video 3: Tratamiento Digestivo (33 s)
 
 | Archivo | Entra en | Máx. | Texto |
 |---|---|---|---|
-| fib_01.mp3 | 0,2 s | 3 s | ¿Gases e inflamación todo el día? |
-| fib_02.mp3 | 3,3 s | 2,2 s | ¿Va al baño con dificultad? |
-| fib_03.mp3 | 5,7 s | 2,2 s | ¿Se siente pesada? |
-| fib_04.mp3 | 8,1 s | 4,4 s | Su colon necesita fibra de verdad. |
-| fib_05.mp3 | 12,8 s | 5,7 s | Malteada Fibeston de VitalMaster: fibra prebiótica con espinaca, té verde, alcachofa y limón. |
-| fib_06.mp3 | 18,7 s | 4,4 s | Un apoyo natural para su tránsito intestinal y su flora. |
-| fib_07.mp3 | 23,3 s | 3,8 s | (Espacio del testimonio.) |
-| fib_08.mp3 | 27,3 s | 5,8 s | Malteada Fibeston, por solo sesenta y cinco mil pesos. Escríbanos al WhatsApp: tres, uno, ocho, ocho, seis, uno, siete, seis, seis, ocho. |
+| dig_01.mp3 | 0,2 s | 3 s | ¿Acidez y ardor después de comer? |
+| dig_02.mp3 | 3,3 s | 2,2 s | ¿Llenura y pesadez? |
+| dig_03.mp3 | 5,7 s | 2,2 s | ¿El colon perezoso? |
+| dig_04.mp3 | 8,1 s | 4,4 s | Su estómago y su colon necesitan cuidado todos los días. |
+| dig_05.mp3 | 12,8 s | 5,7 s | Conozca el Tratamiento Digestivo de VitalMaster: Malteada Citrux con pitaya, jengibre, avena y linaza, y Jarabe Ulsebiden. |
+| dig_06.mp3 | 18,7 s | 4,4 s | Un apoyo natural para su estómago y su colon: ayuda con la acidez, el ardor y la llenura. |
+| dig_07.mp3 | 23,3 s | 3,8 s | (Espacio del testimonio.) |
+| dig_08.mp3 | 27,3 s | 5,8 s | Tratamiento Digestivo, por solo setenta mil pesos. Escríbanos al WhatsApp: tres, uno, ocho, ocho, seis, uno, siete, seis, seis, ocho. |
 
 ---
 
 ## Mensaje para la otra sesión (copiar y pegar)
 
-> Genera con ElevenLabs los 24 audios de la tabla de este archivo (art_, dep_, fib_), uno por bloque, saltando los bloques 07 que son de testimonio. Voz colombiana con energía de venta. Ningún audio puede pasar su duración máxima. Súbelos a `documentos/vitalmaster/anuncios-v2/voz/` en la rama main, como autor Agencia Vectorial.
+> Genera con ElevenLabs los 24 audios de la tabla de este archivo (art_, dep_, dig_), uno por bloque, saltando los bloques 07 que son de testimonio. Voz colombiana con energía de venta. Ningún audio puede pasar su duración máxima. Súbelos a `documentos/vitalmaster/anuncios-v2/voz/` en la rama main, como autor Agencia Vectorial.
