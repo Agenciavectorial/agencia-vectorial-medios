@@ -1,24 +1,26 @@
-# Voz de los videos
+# Guiones de los videos (versión actual)
 
-Los tres videos ya traen voz.
+Los videos ya no usan voz sintética. Solo habla Javier Peña con su voz real, en frases completas, con subtítulos grandes. Debajo va música comercial, que baja de volumen mientras él habla.
 
-- **Javier Peña con su voz real.** Son tramos de sus propios videos de Instagram, grabados en la tienda:
-  - Articular: "Lo recomiendo con el tratamiento articular."
-  - Depurativo: "Vamos a hablar del tratamiento depurativo, el tratamiento del Dremcol y el Hepa. Ese es el tratamiento depurativo que ustedes ya conocen."
-  - Digestivo: "Mucha gente no lo conoce, pero aquí está disponible. Tenemos el Ulsebiden, nuestro producto estrella para el tema gástrico."
-- **Locutor paisa (ElevenLabs).** Narra los golpes del inicio, el producto, los beneficios, las sedes y el precio.
+## Estructura (todas las versiones)
+1. **Gancho (3 golpes de 1,3 s):** "¿TE PASA ESTO?" y tres molestias en letra grande.
+2. **Javier Peña habla** (en la tienda y con el producto).
+3. **El tratamiento:** los productos y los ingredientes.
+4. **Apoyo natural:** 3 beneficios cortos.
+5. **4 tiendas:** Medellín, Manizales, Pereira y Rionegro, más envíos a toda Colombia.
+6. **Oferta:** el precio, el botón de WhatsApp y el número 318 861 7668.
 
-Voces creadas en la cuenta de ElevenLabs (se puede cambiar cuál se usa):
-1. Locutor Paisa VitalMaster (es la que suena en los videos)
-2. Locutor Paisa VitalMaster 2
-3. Locutor Paisa VitalMaster 3
+## Articular ($72.000, Bitamix + Stebron), 28 s
+- Gancho: ¿RODILLAS? / ¿ESPALDA? / ¿CAMINA CON DOLOR?
+- Javier: "Lo recomiendo solito, lo recomiendo con el tratamiento articular."
 
-## Textos del locutor
+## Depurativo ($64.000, Dremcol + Hepa), 34 s
+- Gancho: ¿PESADEZ? / ¿INFLAMACIÓN? / ¿SIN ENERGÍA?
+- Javier: "El tratamiento del Dremcol y el Hepa. Ese es el tratamiento depurativo que ustedes ya conocen. El tratamiento depurativo es el que desintoxica el cuerpo, limpia la sangre, limpia el hígado."
 
-| Video | Inicio | Producto | Beneficio | Sedes | Precio |
-|---|---|---|---|---|---|
-| Articular | ¿Rodillas? ¿Espalda? ¿Camina con dolor? | Tratamiento Articular VitalMaster: Bitamix y Stebron, con cúrcuma, canela y calcio. | Apoyo natural para sus huesos y articulaciones. | Visítenos en Medellín, Manizales, Pereira y Rionegro, ¡o pida con envío a toda Colombia! | Por solo setenta y dos mil pesos. ¡Escríbanos ya al WhatsApp! |
-| Depurativo | ¿Pesadez? ¿Inflamación? ¿Sin energía? | Tratamiento Depurativo VitalMaster: Dremcol y Hepa, con ruibarbo, cúrcuma y hierbas. | Apoyo natural para su colon y su hígado. | (igual) | Por solo sesenta y cuatro mil pesos… |
-| Digestivo | ¿Acidez? ¿Ardor? ¿Llenura? | Tratamiento Digestivo VitalMaster: Citrux y Ulsebiden, con pitaya, jengibre, avena y linaza. | Apoyo natural para su estómago y su colon. | (igual) | Por solo setenta mil pesos… |
+## Digestivo ($70.000, Citrux + Ulsebiden), 28 s
+- Gancho: ¿ACIDEZ? / ¿ARDOR? / ¿LLENURA?
+- Javier: "Tenemos el producto, el Ulsebiden, nuestro producto estrella para el tema gástrico."
 
-La escena "Ellos ya lo toman" es el espacio para el testimonio real y no lleva voz.
+## Para mejorar todavía más
+No hay videos de Javier hablando de Bitamix, Stebron o Citrux. Conviene grabar con el celular, en vertical, 3 clips de 5 a 8 segundos. Ejemplo: "Bitamix y Stebron, el tratamiento articular de VitalMaster. Lo encuentra en nuestras 4 tiendas o se lo enviamos a toda Colombia."
