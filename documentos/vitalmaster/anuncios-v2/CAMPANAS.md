@@ -23,4 +23,4 @@ Presupuesto total: $12.000 a $15.000 al día (unos $4.000 a $5.000 por campaña)
 **Digestivo:**
 ¿Acidez, ardor y llenura después de comer? 🍃 Tratamiento Digestivo VitalMaster: Malteada Citrux (pitaya, jengibre, avena y linaza) + Jarabe Ulsebiden. Apoyo natural para su estómago y colon. Solo $70.000. Escríbanos 👇
 
-Los clips de video son de Pexels, con licencia libre para uso comercial; los créditos están en `creditos.txt`.
+Los videos usan material propio de VitalMaster (Instagram, tienda) y clips de Pexels, con licencia libre para uso comercial; los créditos están en `creditos.txt`.
