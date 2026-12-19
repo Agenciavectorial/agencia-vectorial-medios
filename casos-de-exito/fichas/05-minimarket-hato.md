@@ -1,6 +1,6 @@
 # Minimarket Hato
 
-**Negocio:** minimercado en Medellín.
+**Negocio:** minimercado lácteo en Villavicencio (Meta).
 **Qué compró:** catálogo y propuesta para sus 2 negocios.
 
 ## Qué problema tenía

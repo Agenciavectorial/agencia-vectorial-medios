@@ -1,0 +1,15 @@
+{
+ "cliente": "Vegan Garden",
+ "subtitulo": "Menú interactivo y pedidos · Barranquilla",
+ "acento": "#4D7C0F",
+ "gancho": "Un menú que toma el pedido completo… solo",
+ "tarjetas": [
+  {"t": "El cliente elige por dónde empezar", "inicio": 3.0, "fin": 7.6},
+  {"t": "Foto y precio de cada plato, y se agrega con un toque", "inicio": 8.0, "fin": 13.0},
+  {"t": "Calcula el domicilio según el barrio", "inicio": 13.4, "fin": 20.7},
+  {"t": "El pedido llega listo a WhatsApp", "inicio": 21.1, "fin": 25.3}
+ ],
+ "cierre": "¿Quieres uno así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "200.mp3"
+}

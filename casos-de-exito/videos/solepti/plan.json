@@ -1,0 +1,15 @@
+{
+ "cliente": "Solepti",
+ "subtitulo": "Página y campus virtual de bachillerato",
+ "acento": "#C2410C",
+ "gancho": "Un colegio completo… dentro del celular",
+ "tarjetas": [
+  {"t": "Bachillerato y técnicos, explicados en una página", "inicio": 2.9, "fin": 8.2},
+  {"t": "Una plataforma para estudiantes, acudientes y docentes", "inicio": 8.7, "fin": 14.9},
+  {"t": "Cada estudiante ve su avance, tareas y notas", "inicio": 15.6, "fin": 21.3},
+  {"t": "Clases con teoría, ejemplos y evaluación", "inicio": 21.8, "fin": 30.0}
+ ],
+ "cierre": "¿Quieres una así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "1183.mp3"
+}

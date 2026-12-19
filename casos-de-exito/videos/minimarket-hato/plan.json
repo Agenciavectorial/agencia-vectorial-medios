@@ -1,0 +1,15 @@
+{
+ "cliente": "Minimarket Hato",
+ "subtitulo": "Catálogo y pedidos por WhatsApp · Villavicencio",
+ "acento": "#1E40AF",
+ "gancho": "¿Tu mercado todavía se pide por audio de WhatsApp?",
+ "tarjetas": [
+  {"t": "Boxes de mercado listos para pedir", "inicio": 4.9, "fin": 9.2},
+  {"t": "El cliente arma su box con su presupuesto", "inicio": 9.7, "fin": 18.4},
+  {"t": "Sugiere lo que falta y toma los datos de entrega", "inicio": 18.9, "fin": 25.3},
+  {"t": "El pedido llega completo a WhatsApp", "inicio": 25.8, "fin": 30.2}
+ ],
+ "cierre": "¿Quieres una así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "474.mp3"
+}
