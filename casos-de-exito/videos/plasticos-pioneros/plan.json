@@ -1,0 +1,15 @@
+{
+ "cliente": "Plásticos Pioneros",
+ "subtitulo": "Sitio empresarial con cotizador · Envigado",
+ "acento": "#374151",
+ "gancho": "Una fábrica desde 1991… con una web a su altura",
+ "tarjetas": [
+  {"t": "Sus productos explicados desde el primer vistazo", "inicio": 0.5, "fin": 6.0},
+  {"t": "Su historia, paso a paso, desde 1991", "inicio": 6.5, "fin": 15.3},
+  {"t": "Un cotizador que pide solo lo necesario", "inicio": 15.8, "fin": 22.2},
+  {"t": "La cotización llega lista a WhatsApp", "inicio": 22.7, "fin": 26.8}
+ ],
+ "cierre": "¿Quieres una así para tu empresa?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "1183.mp3"
+}

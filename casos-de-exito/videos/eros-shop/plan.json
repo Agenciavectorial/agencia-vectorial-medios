@@ -1,0 +1,15 @@
+{
+ "cliente": "Eros Shop",
+ "subtitulo": "Tienda de ropa con «Arma tu look» · Medellín",
+ "acento": "#B91C1C",
+ "gancho": "Que tu cliente se arme el outfit antes de comprar",
+ "tarjetas": [
+  {"t": "Una tienda con la identidad de la marca", "inicio": 2.0, "fin": 8.9},
+  {"t": "«Arma tu look»: combina prendas y ve cómo quedan", "inicio": 9.4, "fin": 20.2},
+  {"t": "El look completo pasa a la bolsa con sus tallas", "inicio": 20.6, "fin": 29.3},
+  {"t": "El pedido llega a WhatsApp de la marca", "inicio": 29.8, "fin": 33.2}
+ ],
+ "cierre": "¿Quieres una así para tu marca?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "1167.mp3"
+}

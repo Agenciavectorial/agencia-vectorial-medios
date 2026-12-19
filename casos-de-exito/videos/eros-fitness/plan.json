@@ -1,0 +1,15 @@
+{
+ "cliente": "Eros Fitness",
+ "subtitulo": "Web de entrenador con calculadora · Medellín",
+ "acento": "#B45309",
+ "gancho": "Tu web le calcula las calorías a tu cliente… y te lo manda listo",
+ "tarjetas": [
+  {"t": "La web propia de un entrenador personal", "inicio": 0.4, "fin": 3.6},
+  {"t": "Una calculadora gratis, paso a paso", "inicio": 4.0, "fin": 18.2},
+  {"t": "Calorías, proteína, carbohidratos y grasas al instante", "inicio": 18.7, "fin": 25.6},
+  {"t": "Pide su clase gratis por WhatsApp con todos sus datos", "inicio": 26.0, "fin": 30.2}
+ ],
+ "cierre": "¿Quieres una así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "22.mp3"
+}

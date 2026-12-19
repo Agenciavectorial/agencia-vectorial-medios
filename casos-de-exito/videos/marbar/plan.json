@@ -1,0 +1,15 @@
+{
+ "cliente": "Pasabocas Marbar",
+ "subtitulo": "Catálogo para eventos · Barranquilla",
+ "acento": "#8E0C14",
+ "gancho": "¿Cuántos pasabocas necesito para mi fiesta? La página te lo dice",
+ "tarjetas": [
+  {"t": "Combos para eventos con foto y precio", "inicio": 0.6, "fin": 6.2},
+  {"t": "Calculadora: dices cuántos invitados y te recomienda el combo", "inicio": 6.6, "fin": 14.5},
+  {"t": "Domicilio según el municipio y el barrio", "inicio": 15.0, "fin": 23.8},
+  {"t": "El pedido llega completo a WhatsApp", "inicio": 24.2, "fin": 28.4}
+ ],
+ "cierre": "¿Quieres uno así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "474.mp3"
+}

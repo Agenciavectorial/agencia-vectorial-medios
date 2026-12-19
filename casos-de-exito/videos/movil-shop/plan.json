@@ -1,0 +1,15 @@
+{
+ "cliente": "Móvil Shop",
+ "subtitulo": "De Shopify a tienda propia · Medellín",
+ "acento": "#15803D",
+ "gancho": "Dejó de pagar Shopify… y su tienda quedó igual",
+ "tarjetas": [
+  {"t": "La misma tienda, ahora en un sitio propio", "inicio": 0.5, "fin": 6.3},
+  {"t": "Cada combo con su página, precio y pago contra entrega", "inicio": 6.8, "fin": 12.7},
+  {"t": "Carrito con los datos de envío", "inicio": 13.2, "fin": 19.0},
+  {"t": "El pedido llega a WhatsApp", "inicio": 19.4, "fin": 23.5}
+ ],
+ "cierre": "¿Quieres tu tienda propia?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "200.mp3"
+}
