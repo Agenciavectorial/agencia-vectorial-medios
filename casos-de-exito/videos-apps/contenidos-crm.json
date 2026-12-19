@@ -1,0 +1,122 @@
+[
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "App para barberías · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Tu barbería todavía agenda por WhatsApp y cuaderno?",
+   "guion": "# App para barberías · guion\n\nVideo vertical 1080×1920, 26 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Tu barbería todavía agenda por WhatsApp y cuaderno?\n\n## El problema que resuelve\nLos clientes escriben a toda hora para pedir cita, se cruzan los turnos y al final del día nadie sabe cuánto entró ni cuánto le toca a cada barbero.\n\n## 3 cosas que hace en pantalla\n1. El cliente reserva solo: escoge servicio, barbero y una hora libre, sin crear cuenta.\n2. El dueño ve la agenda del día con botones de llegó, cobrar y WhatsApp.\n3. Las cuentas se hacen solas: entró, salió, te quedó, comisiones y qué clientes vuelven.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Tu barbería todavía agenda por WhatsApp y cuaderno?\n2. Con esta app tus clientes reservan solos: escogen el servicio, su barbero y una hora libre. Las ocupadas se bloquean solas.\n3. Tú abres el panel y ves cómo va tu negocio: la agenda del día, con botón para cobrar y para escribir por WhatsApp.\n4. Sabes cuánto entró, cuánto salió y cuánto te quedó, sin calculadora. Y cuáles clientes vuelven y cuáles no.\n5. ¿Quieres una así para tu barbería? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "Tu barbería con su propia app 💈📱\n\nTus clientes reservan solos: escogen barbero y una hora libre (las ocupadas se bloquean solas). A ti te llega a la agenda.\n\n✓ Agenda del día con cobrar y WhatsApp a un toque\n✓ Entró, salió y te quedó, sin calculadora\n✓ Comisiones por barbero y clientes que vuelven\n✓ Con tu logo, tu nombre y tus colores\n\n$50.000 al mes + $150.000 de implementación (una sola vez).\n¿Quieres una así para tu negocio? Comenta APP y te mandamos la demo 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/01-barberia/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "App para spa de uñas · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Tus clientas te escriben a las 11 de la noche para pedir cita?",
+   "guion": "# App para spa de uñas · guion\n\nVideo vertical 1080×1920, 26 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Tus clientas te escriben a las 11 de la noche para pedir cita?\n\n## El problema que resuelve\nResponder chats todo el día para cuadrar citas quita tiempo de trabajo, y las comisiones del equipo se sacan a mano a fin de mes.\n\n## 3 cosas que hace en pantalla\n1. La clienta reserva sola: escoge servicio, quién la atiende y la hora.\n2. La dueña ve el mes en un vistazo y la agenda de todo el equipo.\n3. Ingresos, gastos y comisiones calculadas solas, y la lista de clientas a las que hay que escribirles para que vuelvan.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Tus clientas te escriben a las once de la noche para pedir cita?\n2. Con esta app reservan solas, a cualquier hora: escogen quién las atiende y la hora libre.\n3. Tú ves cómo va el mes en un vistazo y la agenda de todo tu equipo, con WhatsApp a un toque.\n4. Ingresos, gastos y comisiones se calculan solos. Y la app te avisa a qué clientas escribirles para que vuelvan.\n5. ¿Quieres una así para tu spa? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "Tu spa de uñas con su propia app 💅📱\n\nTus clientas reservan solas, a cualquier hora: escogen el servicio, quién las atiende y la hora libre. Sin chats eternos.\n\n✓ La agenda de todo el equipo en el celular\n✓ Ingresos, gastos y comisiones calculadas solas\n✓ Te avisa a qué clientas escribirles para que vuelvan\n✓ Con tu logo, tu nombre y tus colores\n\n¿Quieres una así para tu negocio? Comenta APP y te mandamos la demo 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/02-spa-unas/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "MaxCool · plataforma de ventas · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Y si registrar una venta fuera tan fácil como decirla?",
+   "guion": "# MaxCool · plataforma de ventas · guion\n\nVideo vertical 1080×1920, 21 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Y si registrar una venta fuera tan fácil como decirla?\n\n## El problema que resuelve\nEn un negocio con mucho movimiento nadie tiene tiempo de anotar cada venta, y al cierre no cuadra la caja ni se sabe qué falta en los tanques.\n\n## 3 cosas que hace en pantalla\n1. El asistente registra la venta con una frase, como se la dirías a un hermano.\n2. Inicio con ventas del día, meta y medios de pago.\n3. Tanques con cuánto queda y el cierre de caja automático.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Y si registrar una venta fuera tan fácil como decirla?\n2. Le dices al asistente lo que vendiste, como a un hermano: vendí tres tamarindo grandes por Nequi.\n3. Y queda registrada al instante, con el aviso de cuánto queda en el tanque.\n4. Ves las ventas del día, la meta y los medios de pago. Cuánto queda en cada tanque. Y el cierre de caja se hace solo.\n5. ¿Quieres una así para tu negocio? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "Registrar una venta tan fácil como decirla 🍧🎙️\n\nHicimos para La Granizada MaXCool una plataforma donde el asistente entiende frases como \"vendí 3 tamarindo grandes por Nequi\" y la venta queda registrada.\n\n✓ Ventas del día, meta y medios de pago\n✓ Cuánto queda en cada tanque y para cuántos vasos alcanza\n✓ Cierre de caja automático\n✓ Funciona en el celular de todo el equipo\n\n¿Quieres una así para tu negocio? Escríbenos 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/03-maxcool/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "Mis Cuentas · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Llega fin de mes y no sabes en qué se fue la plata?",
+   "guion": "# Mis Cuentas · guion\n\nVideo vertical 1080×1920, 24 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Llega fin de mes y no sabes en qué se fue la plata?\n\n## El problema que resuelve\nMezclar la plata personal con la del negocio hace imposible saber cuánto se gana de verdad y en qué se va el dinero.\n\n## 3 cosas que hace en pantalla\n1. Todo lo que tienes, personal y del negocio, en un solo número.\n2. El asistente anota gastos con una frase, en la cuenta y categoría correcta.\n3. El negocio aparte del bolsillo, y los números explicados en palabras simples.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Llega fin de mes y no sabes en qué se fue la plata?\n2. Aquí ves todo lo que tienes, personal y del negocio, en un solo número. Y te recuerda qué cobrar y qué pagar.\n3. Le cuentas al asistente lo que pasó, como a un amigo, y lo anota solo en la cuenta y categoría correcta.\n4. Ves tu negocio aparte de tu bolsillo, y te explica tus números en palabras simples.\n5. ¿Quieres una así? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "¿En qué se fue la plata este mes? 💜📊\n\nMis Cuentas junta tu plata personal y la de tu negocio, y te la explica en palabras simples.\n\n✓ Todo lo que tienes en un solo número\n✓ Anotas gastos hablándole al asistente\n✓ Te recuerda qué cobrar y qué pagar\n✓ Tu negocio separado de tu bolsillo\n\n¿Quieres una app así para ti o para tu negocio? Escríbenos 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/04-mis-cuentas/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "Esencia · tareas y hábitos · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Empiezas el día sin saber por dónde arrancar?",
+   "guion": "# Esencia · tareas y hábitos · guion\n\nVideo vertical 1080×1920, 22 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Empiezas el día sin saber por dónde arrancar?\n\n## El problema que resuelve\nEntre clientes, pendientes personales y distracciones, el día se va sin terminar lo importante.\n\n## 3 cosas que hace en pantalla\n1. Arma tu día y te dice a qué hora terminas.\n2. Tareas por cliente, urgencia y las que generan dinero, con pomodoro para enfocarte.\n3. Hábitos con racha y una figura que muestra tu evolución.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Empiezas el día sin saber por dónde arrancar?\n2. Esta app arma tu día y te dice a qué hora terminas.\n3. Ordena tus tareas por cliente, por urgencia y por las que generan dinero. Y tiene modo enfoque con pomodoro.\n4. Llevas tus hábitos con racha, y ves tu evolución: tu figura se llena con lo que haces.\n5. ¿Quieres una así? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "Tu día organizado, 1 % mejor cada día ✨\n\nEsencia arma tu día, ordena tus tareas por lo que importa y te ayuda a enfocarte.\n\n✓ Te dice a qué hora terminas\n✓ Tareas por cliente, urgencia y las que generan dinero\n✓ Pomodoro para no distraerte\n✓ Hábitos con racha y tu evolución\n\n¿Quieres una app así para tu equipo o tu negocio? Escríbenos 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/05-tareas-esencia/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "CRM para agencia de viajes · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Tus asesoras pierden clientes entre tantos chats de WhatsApp?",
+   "guion": "# CRM para agencia de viajes · guion\n\nVideo vertical 1080×1920, 24 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Tus asesoras pierden clientes entre tantos chats de WhatsApp?\n\n## El problema que resuelve\nCon varias líneas de WhatsApp e Instagram, los chats se pierden, nadie sabe quién atiende a quién y las ventas se enfrían.\n\n## 3 cosas que hace en pantalla\n1. Todas las líneas de WhatsApp e Instagram en una sola bandeja.\n2. Cada chat con su asesora, su historial y su etapa.\n3. Embudo de consulta a viaje pagado y el resumen del día.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Tus asesoras pierden clientes entre tantos chats de WhatsApp?\n2. Este CRM junta todas tus líneas de WhatsApp e Instagram en una sola bandeja.\n3. Cada chat queda con su asesora y su historial. Ves todos los clientes, su etapa y de dónde llegaron.\n4. Y el embudo de ventas, de la consulta al viaje pagado, con lo que toca hacer hoy.\n5. ¿Quieres uno así para tu negocio? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "Ningún cliente perdido entre chats ✈️💬\n\nHicimos para Cayenasam Travel un CRM que junta sus líneas de WhatsApp e Instagram y reparte los clientes entre las asesoras.\n\n✓ Una sola bandeja para todas las líneas\n✓ Cada chat con su asesora y su historial\n✓ Embudo de consulta a viaje pagado\n✓ Asistente con IA en la página\n\n¿Quieres uno así para tu negocio? Escríbenos 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/06-crm-cayenasam/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "CRM para tienda natural · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Tu tienda recibe consultas día y noche y nadie alcanza a responder?",
+   "guion": "# CRM para tienda natural · guion\n\nVideo vertical 1080×1920, 24 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Tu tienda recibe consultas día y noche y nadie alcanza a responder?\n\n## El problema que resuelve\nLas consultas llegan por la página y WhatsApp a toda hora, y sin orden se pierden pedidos.\n\n## 3 cosas que hace en pantalla\n1. Un asistente con IA atiende la página, arma el pedido y pide el WhatsApp.\n2. El cliente pasa solo a la asesora que le toca.\n3. Pegar un chat crea la ficha, y el embudo muestra cada venta en su etapa.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Tu tienda recibe consultas día y noche y nadie alcanza a responder?\n2. Un asistente con inteligencia artificial atiende tu página, arma el pedido y pide el WhatsApp.\n3. El cliente pasa solo a la asesora que le toca. Pegas un chat y el CRM crea la ficha.\n4. Ves cada venta en su etapa, con flujos automáticos por palabra clave y horario.\n5. ¿Quieres uno así? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "Un asistente que atiende tu tienda día y noche 🌿🤖\n\nHicimos para VitalMaster un CRM con asistente de IA que responde en la página, arma el pedido y le pasa el cliente a la asesora.\n\n✓ Asistente con IA en la página\n✓ Reparto automático entre asesoras\n✓ Pegas un chat y se crea la ficha\n✓ Embudo y flujos automáticos\n\n¿Quieres uno así para tu negocio? Escríbenos 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/07-crm-vitalmaster/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
+   "titulo": "CRM de Agencia Vectorial · video de la app",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Videos de las apps",
+   "gancho": "¿Se te olvida a quién escribirle y a quién cobrarle?",
+   "guion": "# CRM de Agencia Vectorial · guion\n\nVideo vertical 1080×1920, 20 segundos, grabado de la app real con **datos de ejemplo** (ningún dato de clientes reales).\n\n## Gancho (3 segundos)\n¿Se te olvida a quién escribirle y a quién cobrarle?\n\n## El problema que resuelve\nSin un sistema, los contactos se enfrían, los cobros se atrasan y el contenido se improvisa.\n\n## 3 cosas que hace en pantalla\n1. La pantalla de hoy: qué hacer y quién espera respuesta.\n2. Embudo de nuevo contacto a cliente que paga.\n3. Cobros con recordatorio por WhatsApp y el tablero de contenido.\n\n## Cierre\n¿Quieres una así para tu negocio? · WhatsApp 324 729 0699 · agenciavectorial.com\n\n## Voz (para grabar con Valentina en ElevenLabs)\nEl video ya trae todo el texto en pantalla y no tiene voz. ElevenLabs no tenía saldo y está prohibido usar OpenAI.\nTexto para la voz, un párrafo por escena:\n\n1. ¿Se te olvida a quién escribirle y a quién cobrarle?\n2. Cada mañana este CRM te dice qué hacer hoy y quién está esperando respuesta.\n3. Tu embudo, de nuevo contacto a cliente que paga. Los cobros con fecha y el recordatorio por WhatsApp listo.\n4. Y el contenido de tus redes, de la idea a publicado.\n5. ¿Quieres uno así para tu negocio? Escríbenos.\n\nCuando esté el audio, se guarda aquí como `voz.mp3` y Vectorial lo monta en el video.\n",
+   "copy": "El CRM con el que trabajamos en la agencia 🚀\n\nLo usamos todos los días para no dejar enfriar a nadie, cobrar a tiempo y tener el contenido en orden. Y lo adaptamos a tu negocio.\n\n✓ Qué hacer hoy y quién espera respuesta\n✓ Embudo de contacto a cliente que paga\n✓ Cobros con recordatorio por WhatsApp\n✓ Tablero de contenido para tus redes\n\n¿Quieres uno así para tu negocio? Escríbenos 👇",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/nifty-hawking-x6ji4x/casos-de-exito/videos-apps/08-crm-agencia/video.mp4"
+  }
+ }
+]
