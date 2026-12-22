@@ -1,0 +1,31 @@
+{
+ "cliente": "The Fedex Barber Shop",
+ "subtitulo": "Página propia y agenda · Guayabal, Medellín",
+ "acento": "#B8892B",
+ "gancho": "Dejó de pagar dos plataformas… y ahora tiene la suya",
+ "tarjetas": [
+  {
+   "t": "Su propia página, con su marca y su dominio",
+   "inicio": 3.3,
+   "fin": 6.5
+  },
+  {
+   "t": "La carta de precios, como el tablero del local",
+   "inicio": 7.2,
+   "fin": 12.2
+  },
+  {
+   "t": "Marcas lo que quieres y te arma el combo más barato",
+   "inicio": 12.9,
+   "fin": 20.6
+  },
+  {
+   "t": "Escoges el corte y lo mandas por WhatsApp",
+   "inicio": 21.3,
+   "fin": 28.1
+  }
+ ],
+ "cierre": "¿Quieres uno así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "musica-a.mp3"
+}

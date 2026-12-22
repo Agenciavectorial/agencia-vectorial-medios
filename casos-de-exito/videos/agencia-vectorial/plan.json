@@ -1,0 +1,31 @@
+{
+ "cliente": "Agencia Vectorial",
+ "subtitulo": "Nuestra página nueva · Medellín",
+ "acento": "#7C3AED",
+ "gancho": "Le hicimos la página a 14 negocios… y estrenamos la nuestra",
+ "tarjetas": [
+  {
+   "t": "Nos dices qué necesita tu negocio y te asesoramos",
+   "inicio": 3.3,
+   "fin": 7.0
+  },
+  {
+   "t": "Páginas reales de nuestros clientes, para que las pruebes",
+   "inicio": 7.7,
+   "fin": 12.6
+  },
+  {
+   "t": "Apps para barberías, spas y CRM a la medida",
+   "inicio": 13.3,
+   "fin": 18.4
+  },
+  {
+   "t": "Precios claros y formas de pago",
+   "inicio": 19.1,
+   "fin": 24.2
+  }
+ ],
+ "cierre": "¿Quieres uno así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "musica-c.mp3"
+}

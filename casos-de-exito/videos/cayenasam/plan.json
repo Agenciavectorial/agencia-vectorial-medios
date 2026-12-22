@@ -1,0 +1,31 @@
+{
+ "cliente": "Cayenasam Travel",
+ "subtitulo": "Página en 3 idiomas · Medellín y República Dominicana",
+ "acento": "#1D4ED8",
+ "gancho": "Una agencia de viajes que le habla al turista… en su idioma",
+ "tarjetas": [
+  {
+   "t": "Excursiones y paquetes con precio a la vista",
+   "inicio": 3.3,
+   "fin": 6.7
+  },
+  {
+   "t": "En español, inglés y francés",
+   "inicio": 7.4,
+   "fin": 11.9
+  },
+  {
+   "t": "El cliente arma su viaje con un toque",
+   "inicio": 12.6,
+   "fin": 17.8
+  },
+  {
+   "t": "La cotización llega lista a WhatsApp",
+   "inicio": 18.5,
+   "fin": 24.7
+  }
+ ],
+ "cierre": "¿Quieres uno así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "musica-b.mp3"
+}
