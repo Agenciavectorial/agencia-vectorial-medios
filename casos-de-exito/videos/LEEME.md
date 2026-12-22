@@ -10,7 +10,7 @@ Verticales 1080×1920, con música y textos en pantalla, **sin voz**: ElevenLabs
 | 03 | Solepti | `solepti/` | Hecho |
 | 04 | Plásticos Pioneros | `plasticos-pioneros/` | Hecho |
 | 05 | Minimarket Hato | `minimarket-hato/` | Hecho |
-| 06 | Amelia Nail Spa | — | La app la hizo Vectorial (spa de uñas). La página está pendiente: sus fotos están en Cloudinary y esta sesión no tiene acceso. Parte en cámara lista |
+| 06 | Amelia Nail Spa | `amelia-nail-spa/` | Hecho (página) · la app la hizo Vectorial (spa de uñas) · parte en cámara lista |
 | 07 | Cayenasam | `cayenasam/` | Hecho (página) · el CRM lo hizo Vectorial |
 | 08 | The Fedex Barber Shop | `the-fedex-barber/` | Hecho (página) · la app la hizo Vectorial (barberías) |
 | 09 | Pupi's Barbershop | — | [PREGUNTAR] qué incluye la app de barberos |

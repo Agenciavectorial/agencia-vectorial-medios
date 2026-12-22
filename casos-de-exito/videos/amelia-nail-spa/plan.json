@@ -1,0 +1,36 @@
+{
+ "cliente": "Amelia Nail Spa",
+ "subtitulo": "Página y agenda en línea · Medellín",
+ "acento": "#7C5C94",
+ "gancho": "Un spa que se ve igual de bonito… en el celular",
+ "tarjetas": [
+  {
+   "t": "Su página, con la esencia del spa",
+   "inicio": 3.3,
+   "fin": 6.5
+  },
+  {
+   "t": "Cada técnica explicada, con su duración",
+   "inicio": 7.2,
+   "fin": 12.6
+  },
+  {
+   "t": "Galería de trabajos reales",
+   "inicio": 13.3,
+   "fin": 18.2
+  },
+  {
+   "t": "Reseñas de sus clientas",
+   "inicio": 18.9,
+   "fin": 24.8
+  },
+  {
+   "t": "Y la cita se aparta en línea",
+   "inicio": 25.5,
+   "fin": 28.8
+  }
+ ],
+ "cierre": "¿Quieres uno así para tu negocio?",
+ "boton": "Escríbenos por WhatsApp",
+ "musica": "musica-c.mp3"
+}

@@ -138,24 +138,27 @@ Pruébala 7 días gratis. Comenta APP 👇
 #AgenciaVectorial #Medellín #Barbería #BarberíaMedellín #SpaMedellín #AgendaOnline #CitasOnline #EmprendedoresMedellín #AppParaNegocios #Estética
 ```
 
-## 07 · Viernes 16 de enero · Caso app de spa (Amelia)
+## 07 · Viernes 16 de enero · Caso Amelia Nail Spa
 
 - **Semana:** 2 · Barberías y spas
 - **Formato:** Reel
-- **Pieza:** `videos-apps/02-spa-unas/ (rama de Vectorial)`
-- **Ojo:** Si ya está grabada la parte de Cristian sobre Amelia, usar esa versión y nombrar a Amelia solo con su permiso.
+- **Pieza:** `casos-de-exito/videos/amelia-nail-spa/`
+- **Ojo:** Si ya está grabada la parte de Cristian sobre Amelia (PARA-GRABAR-EN-EL-ESPACIO.md § 2), usar esa versión. Publicar solo con permiso de Amelia.
 
 ```
-Tu spa de uñas con su propia app 💅📱
+Un spa que se ve igual de bonito… en el celular 💅💜
 
-Tus clientas reservan solas, a cualquier hora: escogen el servicio, quién las atiende y la hora libre. Sin chats eternos.
+Para Amelia Nail Spa (C.C. Bosque Plaza, Medellín) hicimos una página con toda su esencia:
+✅ Cada técnica explicada, con su duración
+✅ Galería de trabajos reales
+✅ Reseñas de sus clientas
+✅ La cita se aparta en línea, en segundos
 
-✓ La agenda de todo el equipo en el celular
-✓ Ingresos, gastos y comisiones calculadas solas
-✓ Te avisa a qué clientas escribirles para que vuelvan
-✓ Con tu logo, tu nombre y tus colores
+Y por dentro, una app para el equipo: agenda, cobros y lo que gana cada chica.
 
-¿Quieres una así para tu negocio? Comenta APP y te mandamos la demo 👇
+👉 ¿Tienes un spa, salón o centro de estética? Escríbenos al 324 729 0699 o entra a agenciavectorial.com
+
+#AgenciaVectorial #Medellín #SpaDeUñas #NailsMedellín #UñasMedellín #PáginasWebMedellín #Estética #EmprendedoresMedellín #AgendaOnline #DiseñoWeb
 ```
 
 ## 08 · Sábado 17 de enero · Oferta apps 7 días gratis

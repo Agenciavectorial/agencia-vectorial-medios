@@ -26,7 +26,7 @@ Tomas de pantalla para pegar: video de la app MaxCool (videos-apps/03-maxcool) y
 | Llamado | «Si tu negocio tiene mucho movimiento y nadie alcanza a anotar, escríbeme. Te hacemos una a la medida.» |
 
 ## 2. Amelia Nail Spa · «Tu spa sabe cuánto gana cada chica sin hacer cuentas»
-Tomas de pantalla para pegar: video de la app de spa (videos-apps/02-spa-unas). La página de Amelia se graba cuando esta sesión tenga acceso a sus fotos (ver bitácora).
+Tomas de pantalla para pegar: video de la página (casos-de-exito/videos/amelia-nail-spa) y de la app de spa (videos-apps/02-spa-unas).
 
 | Parte | Lo que dices |
 |---|---|

@@ -137,6 +137,21 @@
  {
   "accion": "contenido_guardar",
   "contenido": {
+   "titulo": "Amelia Nail Spa · caso de éxito · video",
+   "red": "Instagram",
+   "formato": "Caso de éxito",
+   "estado": "aprobar",
+   "pilar": "Casos de éxito",
+   "campana": "Casos de éxito · páginas y tiendas",
+   "gancho": "Un spa que se ve igual de bonito... en el celular",
+   "guion": "# Amelia Nail Spa · guion del video\n\n**Tipo:** solo pantalla. La app del spa sale en el video de Vectorial (videos-apps/02-spa-unas) y la parte con Cristian en cámara está en `PARA-GRABAR-EN-EL-ESPACIO.md` § 2.\n**Duración:** 33 s · vertical 1080×1920.\n**Página:** https://amelianailspa.com\n\n| Tiempo | En pantalla | Texto en pantalla | Voz (Valentina) |\n|---|---|---|---|\n| 0–3 s | Gancho a pantalla completa | Un spa que se ve igual de bonito… en el celular | Un spa que se ve igual de bonito en el celular. |\n| 3–7 s | Inicio: «Belleza, cuidado y amor en cada detalle», abierto ahora y reseñas de Google | 01 · Su página, con la esencia del spa | Para Amelia Nail Spa, en Medellín, hicimos una página con toda la esencia del spa. |\n| 7–13 s | «Nuestros servicios»: acrílicas, semipermanente, pestañas, con su duración | 02 · Cada técnica explicada, con su duración | Cada técnica está explicada, con lo que dura. |\n| 13–18 s | «Diseños que te enamoran»: galería con filtros | 03 · Galería de trabajos reales | Una galería con sus trabajos reales. |\n| 18–24 s | «Clientas que confían en nosotros» | 04 · Reseñas de sus clientas | Lo que dicen sus clientas. |\n| 24–29 s | «Tu cita en segundos» con botón para agendar | 05 · Y la cita se aparta en línea | Y la cita se aparta en línea, en segundos. |\n| 29–33 s | Cierre de Agencia Vectorial | ¿Quieres uno así para tu negocio? | ¿Quieres una así para tu spa? Escríbenos. |\n\n## Antes y después\n- **Antes:** [PREGUNTAR] cómo llevaban las citas (la ficha vieja del repositorio usaba Kumbio).\n- **Después:** página propia con servicios, galería, reseñas, cómo llegar y agenda en línea, más la app del spa para el equipo.\n- **Resultado:** [PREGUNTAR] citas que llegan solas y qué dijo la dueña.\n\n## Guion de voz seguido (para ElevenLabs)\nUn spa que se ve igual de bonito en el celular. Para Amelia Nail Spa, en Medellín, hicimos una página con toda la esencia del spa. Cada técnica está explicada, con lo que dura. Una galería con sus trabajos reales. Lo que dicen sus clientas. Y la cita se aparta en línea, en segundos. ¿Quieres una así para tu spa? Escríbenos.\n\n> El video ya tiene música y textos. Cuando haya saldo en ElevenLabs: generar `voz.mp3` con este texto, ponerlo junto a `plan.json` y volver a montar.\n\n## Notas\n- Grabado de la página publicada (rama `ajustes-cliente` de su repositorio) servida aquí. Los videos de la página vienen de Cloudinary y no aparecen; las escenas usadas solo tienen fotos.\n- Se ocultó el aviso de bienvenida para que no tape la página.\n- [PREGUNTAR] Antes de publicar: ¿Amelia está de acuerdo con que mostremos su página?\n",
+   "copy": "Un spa que se ve igual de bonito… en el celular 💅💜\n\nPara Amelia Nail Spa (C.C. Bosque Plaza, Medellín) hicimos una página con toda su esencia:\n✅ Cada técnica explicada, con su duración\n✅ Galería de trabajos reales\n✅ Reseñas de sus clientas\n✅ La cita se aparta en línea, en segundos\n\nY por dentro, una app para el equipo: agenda, cobros y lo que gana cada chica.\n\n👉 ¿Tienes un spa, salón o centro de estética? Escríbenos al 324 729 0699 o entra a agenciavectorial.com\n\n#AgenciaVectorial #Medellín #SpaDeUñas #NailsMedellín #UñasMedellín #PáginasWebMedellín #Estética #EmprendedoresMedellín #AgendaOnline #DiseñoWeb",
+   "enlace": "https://github.com/Agenciavectorial/agencia-vectorial-medios/blob/claude/magical-fermi-3n021d/casos-de-exito/videos/amelia-nail-spa/video.mp4"
+  }
+ },
+ {
+  "accion": "contenido_guardar",
+  "contenido": {
    "titulo": "Cayenasam Travel · caso de éxito · video",
    "red": "Instagram",
    "formato": "Caso de éxito",
