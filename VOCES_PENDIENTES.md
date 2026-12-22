@@ -309,6 +309,13 @@ Lo mejor es la voz real de Cristian, grabada en bloque. Valentina solo si él lo
 
 ---
 
+## 5 · Audio de ruido blanco (Gran Toque · Noche tranquila)
+No es voz: es un efecto de sonido de ElevenLabs. Lluvia suave o ruido blanco parejo, sin música, de 30 a 60 minutos (o un tramo de 1 a 2 minutos que se repite sin cortes).
+- **Va en:** agenciavectorial · `tools/colmena-grantoque/tienda/audio/ruido-blanco.mp3`. El QR que lo abre va en la tarjeta de la caja y en la guía.
+- **Sin este audio no se vende** el nivel Para regalar de Noche tranquila (ver `conocimiento/GUIAS_CLIENTE.md`).
+
+---
+
 ## Cuando esté grabado
 1. Marcar aquí cada video con ✅ y la fecha.
 2. Dejar una entrada en la bitácora del punto de control con los que quedaron.
