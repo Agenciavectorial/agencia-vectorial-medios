@@ -12,7 +12,17 @@ Capturas de cada página en `capturas/` (`todas-las-paginas.jpg` las muestra jun
 - Las 24 páginas viejas que se quitan (landings, cotizadores, precios viejos, vendedor IA y 3 artículos del blog sobre IA) **redirigen a la página nueva que corresponde**. Si un anuncio o un enlace viejo apunta a ellas, el cliente llega bien.
 - **Se une con lo publicado sin choques.** Al publicarla se conserva todo lo que hay hoy en agenciavectorial.com, incluido el CRM (/crm) con el tablero del 22 de diciembre y la presentación de VitalMaster.
 
-**Lo que corregí hoy:** en celular, el cohete animado del inicio cruzaba por encima de la frase principal y tapaba la lectura un par de segundos. Ya no pasa por el inicio en celular (sigue en las demás secciones y en computador).
+**Lo que corregí hoy:**
+- Los arreglos que pidió Vectorial en su revisión de la web publicada, ya hechos en la nueva:
+  - Los títulos de las 42 páginas que pasaban de 60 letras quedaron cortos y como frase normal. En los artículos se quitó «| Agencia Vectorial».
+  - Las descripciones de las 15 páginas principales quedaron cortas, con el beneficio y la ciudad al principio.
+  - Los PDF de clientes (MaxCool, CapyPlay, Terapia Ocupacional) y la copia de VitalMaster ya no salen en Google.
+  - La guía interna del CRM (/CRM.md) ya no se puede abrir.
+  - Sorteos tiene título principal.
+  - La política de privacidad tiene descripción, dirección canónica e imagen para compartir.
+  - El sitemap quedó con fecha de hoy.
+  - El salto de la página de inicio no pasa en la versión nueva: medido en 0 en inicio, precios, portafolio, páginas web y apps.
+- En celular, el cohete animado del inicio cruzaba por encima de la frase principal y tapaba la lectura un par de segundos. Ya no pasa por el inicio en celular (sigue en las demás secciones y en computador).
 
 ---
 
@@ -62,7 +72,10 @@ Marca cada punto con ✅ (así está bien), ✏️ (cambiar, y cómo) o ❌ (qui
 - [ ] En el portafolio y en el inicio salen páginas de clientes para probarlas. ¿Todos están de acuerdo? (Hato, VetMas y los demás del portafolio).
 - [ ] Hay páginas internas de clientes (cuentas de cobro, propuestas, planes y aprobaciones: Eros, Marbar, Bi You, VetMas, Elizabeth, Terapia Ocupacional y otras) que **no salen en Google**, pero se abren si alguien tiene el enlace. ¿Las dejamos así o las paso a /documentos, que no se puede abrir?
 
-### 7. Anuncios
+### 7. Enlace roto
+- [ ] [PREGUNTAR] La barbería del portafolio (labarberia2006.ink) no abre: ¿el cliente renovó el dominio? Si no, se quita el enlace y queda solo la captura.
+
+### 8. Anuncios
 - [ ] [PREGUNTAR] ¿Qué enlaces usan los anuncios activos? Todas las páginas viejas redirigen bien, pero conviene poner el enlace nuevo directo para no perder la medición.
 
 ---
