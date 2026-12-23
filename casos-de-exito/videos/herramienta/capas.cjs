@@ -4,7 +4,7 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const A = '/tmp/claude-0/s/749370703498/scratchpad/assets';
+const A = process.env.ACTIVOS || path.join(__dirname, 'activos');
 const plan = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const out = path.resolve(process.argv[3]);
 fs.mkdirSync(out, { recursive: true });

@@ -3,7 +3,7 @@
 Uso: armar.py carpeta-del-caso musica.mp3"""
 import json, os, subprocess, sys
 d, mus = os.path.abspath(sys.argv[1]), sys.argv[2]
-T = '/tmp/claude-0/s/749370703498/scratchpad/tools'
+T = os.path.dirname(os.path.abspath(__file__))
 base = json.load(open(f'{d}/base.json'))
 m = json.load(open(f'{d}/marcas.json'))
 ini, fin = m['lista'], m['fin']

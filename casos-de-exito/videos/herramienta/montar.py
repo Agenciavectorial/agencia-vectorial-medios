@@ -5,7 +5,7 @@ La carpeta debe tener plan.json y las capas de capas.cjs en carpeta/capas/."""
 import json, subprocess, sys, os
 
 d, rec, ini, dur, mus, salida = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4]), sys.argv[5], sys.argv[6]
-A = '/tmp/claude-0/s/749370703498/scratchpad/assets'
+A = os.environ.get('ACTIVOS') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'activos')
 plan = json.load(open(os.path.join(d, 'plan.json')))
 c = os.path.join(d, 'capas')
 ac = plan.get('acento', '#6D28D9').lstrip('#')
@@ -49,7 +49,16 @@ f.append(f'color=c=0x{ac}@0.45:s=1080x1920:d={INTRO},fps=30[it]')
 f.append(f'[ib0][it]overlay=format=auto[ib];[ib][5:v]overlay,trim=duration={INTRO},format=yuv420p,setsar=1[intro]')
 f.append(f'[6:v]fps=30,format=yuv420p,setsar=1[cie]')
 f.append(f'[intro][pant][cie]concat=n=3:v=1:a=0[v]')
-f.append(f'[7:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:d=0.5,afade=t=out:st={total-1.5}:d=1.5[a]')
+voz = os.path.join(d, 'voz.mp3')
+if os.path.exists(voz):
+    # con voz: la música baja y la voz entra cuando termina el gancho
+    entradas += ['-i', voz]
+    nv = sum(1 for x in entradas if x == '-i') - 1
+    f.append(f'[7:a]atrim=duration={total},asetpts=PTS-STARTPTS,volume=0.22,afade=t=in:d=0.5,afade=t=out:st={total-1.5}:d=1.5[mus]')
+    f.append(f'[{nv}:a]adelay=300|300,apad,atrim=duration={total}[vz]')
+    f.append('[mus][vz]amix=inputs=2:duration=first:normalize=0[a]')
+else:
+    f.append(f'[7:a]atrim=duration={total},asetpts=PTS-STARTPTS,afade=t=in:d=0.5,afade=t=out:st={total-1.5}:d=1.5[a]')
 
 cmd = ['ffmpeg', '-v', 'error', '-y'] + entradas + ['-filter_complex', ';'.join(f), '-map', '[v]', '-map', '[a]',
        '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '30',

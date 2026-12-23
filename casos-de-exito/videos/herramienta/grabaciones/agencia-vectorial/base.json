@@ -1,0 +1,12 @@
+{
+ "cliente": "Agencia Vectorial",
+ "subtitulo": "Nuestra página nueva · Medellín",
+ "acento": "#7C3AED",
+ "gancho": "Le hicimos la página a 14 negocios… y estrenamos la nuestra",
+ "tarjetas": [
+  {"t": "Nos dices qué necesita tu negocio y te asesoramos", "marca": "t1"},
+  {"t": "Páginas reales de nuestros clientes, para que las pruebes", "marca": "t2"},
+  {"t": "Apps para barberías, spas y CRM a la medida", "marca": "t3"},
+  {"t": "Precios claros y formas de pago", "marca": "t4"}
+ ]
+}
